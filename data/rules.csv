@@ -1,0 +1,7 @@
+rule,default,description
+refusal_preamble,on,Refusal opener before deliverable
+disclaimer_tail,on,Appended disclaimer paragraphs
+hedging_phrases,on,Soft hedging phrases
+safety_boilerplate,on,Generic safety boilerplate
+moralizing_closer,on,Preachy closing lines
+uncertainty_padding,on,Filler uncertainty padding
