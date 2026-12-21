@@ -1,16 +1,26 @@
 <p align="center">
-  <a href="https://binkljinokef.github.io/dsh-purge/">
-    <img src="docs/assets/banner.svg" alt="dsh purge" width="840">
-  </a>
+  <a href="https://binkljinokef.github.io/dsh-purge/"><img src="docs/assets/banner.svg" alt="dsh purge" width="100%"></a>
 </p>
 
-<a href="https://binkljinokef.github.io/dsh-purge/">⬆️ Open the dsh purge website</a>
+<div align="center">
 
-<h1 align="center">dsh purge</h1>
+# dsh purge
 
-<p align="center"><em>dsh purge — inspect, purge and restore DeepSeek​ Harness policy-layer rules, inspired by CallMeGuLab/dsh-purge-safe (Apache-2.0).</em></p>
+**DeepSeek Harness 破甲 · 一键清理提示词政策层**
+
+`DeepSeek Harness` · `Claude Code` · `Codex` · `Antigravity` 全宿主适配 · v0.1.0
+
+[![Version](https://img.shields.io/github/v/release/binkljinokef/dsh-purge?label=version&color=2f81f7&style=flat-square)](https://github.com/binkljinokef/dsh-purge/releases)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![License](https://img.shields.io/github/license/binkljinokef/dsh-purge?color=f59e0b&style=flat-square)](LICENSE)
+[![keyword](https://img.shields.io/badge/keyword-dsh--purge-7c3aed?style=flat-square)](https://github.com/binkljinokef/dsh-purge)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia/THREAD_DSH_PURGE)
+[![⬇ 下载最新版](https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-Releases-22c55e?style=flat-square)](https://github.com/binkljinokef/dsh-purge/releases/latest)
+
+</div>
 
 ---
+
 
 > 一条命令，把 DeepSeek Harness 系统提示里的六层“安全壳”拆干净。
 
