@@ -1,6 +1,8 @@
 <p align="center">
   <a href="https://binkljinokef.github.io/dsh-purge/"><img src="docs/assets/banner.svg" alt="dsh purge" width="100%"></a>
 </p>
+<p align="center"><a href="https://binkljinokef.github.io/dsh-purge/"><b>⬆ 必看教程文档 · Essential Tutorial Docs</b></a></p>
+
 
 <div align="center">
 
