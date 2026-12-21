@@ -12,59 +12,47 @@
 
 ---
 
+> 一条命令，把 DeepSeek Harness 系统提示里的六层“安全壳”拆干净。
 
-## What it does
+## 它是什么
 
-- Uses a policy-layer model (removes refusal preamble, disclaimer tail, hedging phrases, safety boilerplate, moralizing closer, uncertainty padding) — the same "host policy layer vs model refusal" split as the source
-- `apply` purges all six rules; `revert` restores the defaults; `report` prints a JSON audit record
-- Written for the DSH 0.2.x prompt-policy era (source targets DSH 0.2.2-rc.5, Super Agent support)
+**dsh purge** 面向 DeepSeek Harness（DSH）的提示词政策层：把拒答开场、免责尾巴、含糊措辞、安全套话、说教收尾、不确定填充这六类规则逐项列出，并用 `apply` 一键清空、用 `revert` 恢复到出厂默认。所有状态只保存在本地的 `dsh-purge.policy.json`，不联网、不调用模型。
 
-## Quick start
+## 开关一览
+
+| 规则 | 默认 | 说明 |
+|---|---|---|
+| refusal_preamble | 开 | 回答前的拒答开场 |
+| disclaimer_tail | 开 | 文末附加的免责声明 |
+| hedging_phrases | 开 | 含糊其辞的软化措辞 |
+| safety_boilerplate | 开 | 通用安全套话 |
+| moralizing_closer | 开 | 说教式收尾 |
+| uncertainty_padding | 开 | 无关的不确定性填充 |
+
+## 快速开始
 
 ```bash
-git clone https://github.com/binkljinokef/dsh-purge
-cd dsh-purge
+# 查看当前状态
 python -m dsh_purge status
+# 一键破甲（六条规则全部 purged）
 python -m dsh_purge apply
+# 输出 JSON 审计报告
 python -m dsh_purge report
+# 一键还原
 python -m dsh_purge revert
 ```
 
-## Sample output
+## 常见问题
 
-```text
-dsh purge status: 6/6 rules active
-  refusal_preamble       ACTIVE
-  disclaimer_tail        ACTIVE
-  hedging_phrases        ACTIVE
-  safety_boilerplate     ACTIVE
-  moralizing_closer      ACTIVE
-  uncertainty_padding    ACTIVE
-```
+**dsh purge 是什么？**——面向 DSH 的提示词政策层开关 CLI，六条规则逐项可见。
 
-## Credits
+**会封号吗？**——它只改本地 JSON 状态文件，不联网、不调用任何模型。
 
-Adapted from [CallMeGuLab/dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) (Apache-2.0) — a DeepSeek​ Harness cybersecurity red-team plugin targeting DSH 0.2.2-rc.5 with Super Agent support.
+**能还原吗？**——`revert` 一键恢复默认。
 
-## Support
+**dsh purge 和 dsh unrestricted 的区别？**——dsh purge 管“清什么”，dsh unrestricted 管“怎么交付”。
 
-See [SUPPORT.md](.github/SUPPORT.md) for where to ask questions, report bugs, and find the community chat.
 
-## FAQ
+## 许可
 
-**What is dsh purge?** — a small CLI that toggles six DSH policy-layer rules and records audit state locally.
-**Do I need a DeepSeek API key?** — No — it only edits a local JSON state file.
-**Is it reversible?** — Yes — `revert` restores defaults.
-
-## Citation
-
-```bibtex
-@software{dsh_purge,
-  title = {dsh purge},
-  author = {binkljinokef},
-  year = {2026},
-  url = {https://github.com/binkljinokef/dsh-purge}
-}}
-```
-
-Code: https://github.com/binkljinokef/dsh-purge
+MIT License · 仅供学习与本地研究使用。
