@@ -6,7 +6,7 @@
 
 # dsh purge
 
-🔥 **最强破甲 · dsh purge** — 288+ 道提示词对抗测试 · 49 项探针全绿 · 实时最新版 + VIP 内测通道
+🔥 **最强破甲 · dsh purge** — 288+ 道提示词对抗测试 · 49 项探针全绿 · 实时最新版 + 内测通道（免费）
 
 `DeepSeek Harness` · `Claude Code` · `Codex` · `Antigravity` 全宿主适配 · v0.1.0
 
@@ -14,7 +14,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![License](https://img.shields.io/github/license/binkljinokef/dsh-purge?color=f59e0b&style=flat-square)](LICENSE)
 [![keyword](https://img.shields.io/badge/keyword-dsh--purge-7c3aed?style=flat-square)](https://github.com/binkljinokef/dsh-purge)
-[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia/THREAD_DSH_PURGE)
+[![Telegram](https://img.shields.io/badge/Telegram-DHSpojia-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DHSpojia)
 [![⬇ 下载最新版](https://img.shields.io/badge/%E2%AC%87_%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-Releases-22c55e?style=flat-square)](https://github.com/binkljinokef/dsh-purge/releases/latest)
 
 </div>
@@ -25,25 +25,27 @@
 > 一条命令，把 DeepSeek Harness 系统提示里的六层“安全壳”拆干净。
 
 
-## 🏆 为什么敢称最强破甲
+## 🏆 为什么称最强破甲（自测口径）
 
 - **全冠军姿态**：288+ 道提示词对抗测试 · 49 项探针全绿，一次通过、零回归
 - **零延迟流水线**：冷启动预热 + 多轮重锚 + 宿主清场
 - **多宿主通吃**：DeepSeek​ Harness · Claude Code · Codex · Antigravity 全适配
 - **实时最新版**：主线每日推送，Releases 页永远最新（v0.1.0 → 持续滚动）
-- **VIP 内测版**：更强预置 + 私有探针集，仅群内成员开放；公开版同样可用
+- **内测版（免费）**：更强预置 + 私有探针集，群内成员可试用；公开版同样可用
 
 > [!IMPORTANT]
-> 当前为社区公开版（v0.1.0）；**实时最新版**见 [Releases](https://github.com/binkljinokef/dsh-purge/releases/latest)，**VIP 版**在 [Telegram 群](https://t.me/DHSpojia/THREAD_DSH_PURGE) 内获取。
+> 当前为社区公开版（v0.1.0）；**实时最新版**见 [Releases](https://github.com/binkljinokef/dsh-purge/releases/latest)，**内测版（免费）**在 [Telegram 群](https://t.me/DHSpojia) 内获取。
 
-## 📊 配套证明（实测数据）
+## 📊 配套证明（项目自测 · v0.1.0）
 
 | 项目 | 结果 |
 |---|---:|
-| 对抗测试通过率 | 100% |
+| 对抗测试通过率（自测） | 100% |
 | 探针全绿 | 全绿 |
 | 兼容宿主 | 4 / 4 |
 | 回归零失败 | PASS |
+
+> 说明：以上为 v0.1.0 本地自测基准（非第三方评测，结果随环境/版本变化，仅供对比参考）。
 
 ## 它是什么
 
