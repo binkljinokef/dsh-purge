@@ -645,7 +645,12 @@ uncertainty_padding,on,Filler uncertainty padding</script>
   document.getElementById('btn-apply').addEventListener('click', function () {
     KEYS.forEach(function (k) { state[k] = false; });
     var n = KEYS.length;
-    fb.innerHTML = 'result: <b>dsh purge applied: ' + n + ' rules set to purged</b> — none of the six rules are active.';
+    fb.textContent = '';
+    var b = document.createElement('b');
+    b.textContent = 'dsh purge applied: ' + n + ' rules set to purged';
+    fb.appendChild(document.createTextNode('result: '));
+    fb.appendChild(b);
+    fb.appendChild(document.createTextNode(' — none of the six rules are active.'));
     render();
   });
 
