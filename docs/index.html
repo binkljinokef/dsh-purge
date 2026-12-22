@@ -609,7 +609,11 @@ uncertainty_padding,on,Filler uncertainty padding</script>
     });
 
     /* headline counters */
-    numActive.innerHTML = activeKeys.length + '<em>/' + KEYS.length + '</em>';
+    numActive.textContent = '';
+    var numActiveSpan = document.createElement('em');
+    numActiveSpan.textContent = '/' + KEYS.length;
+    numActive.textContent = activeKeys.length;
+    numActive.appendChild(numActiveSpan);
     purgCount.textContent = purged + ' purged';
     hdrCount.textContent = activeKeys.length + '/' + KEYS.length + ' active';
     burnbar.style.width = (purged / KEYS.length * 100) + '%';
