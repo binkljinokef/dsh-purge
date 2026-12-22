@@ -567,11 +567,14 @@ uncertainty_padding,on,Filler uncertainty padding</script>
   /* ---------- build board ---------- */
   var board = document.getElementById('board');
   var segs = document.getElementById('segs');
+  function escapeHTML(str) {
+    return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  }
   board.innerHTML = RULES.map(function (r, idx) {
-    return '<button type="button" class="rule" role="switch" aria-checked="true" data-rule="' + r.rule + '">' +
+    return '<button type="button" class="rule" role="switch" aria-checked="true" data-rule="' + escapeHTML(r.rule) + '">' +
       '<span class="r-top"><span class="r-id">R' + (idx + 1) + '</span><span class="chip">ACTIVE</span></span>' +
-      '<span class="r-name">' + r.rule + '</span>' +
-      '<span class="r-desc">' + r.description + '</span>' +
+      '<span class="r-name">' + escapeHTML(r.rule) + '</span>' +
+      '<span class="r-desc">' + escapeHTML(r.description) + '</span>' +
       '<span class="r-foot"><span class="r-hint">click to toggle</span><span class="mini" aria-hidden="true"></span></span>' +
       '</button>';
   }).join('');
@@ -638,7 +641,7 @@ uncertainty_padding,on,Filler uncertainty padding</script>
     if (!btn) { return; }
     var key = btn.getAttribute('data-rule');
     state[key] = !state[key];
-    fb.innerHTML = 'demo toggle: <b>' + key + '</b> is now ' + (state[key] ? 'ACTIVE' : 'purged') + '. The CLI acts on all six at once via apply / revert.';
+    fb.textContent = 'demo toggle: ' + key + ' is now ' + (state[key] ? 'ACTIVE' : 'purged') + '. The CLI acts on all six at once via apply / revert.';
     render();
   });
 
