@@ -638,20 +638,41 @@ uncertainty_padding,on,Filler uncertainty padding</script>
     if (!btn) { return; }
     var key = btn.getAttribute('data-rule');
     state[key] = !state[key];
-    fb.innerHTML = 'demo toggle: <b>' + key + '</b> is now ' + (state[key] ? 'ACTIVE' : 'purged') + '. The CLI acts on all six at once via apply / revert.';
+    fb.textContent = '';
+    var textNode = document.createTextNode('demo toggle: ');
+    var b = document.createElement('b');
+    b.textContent = key;
+    var textNode2 = document.createTextNode(' is now ' + (state[key] ? 'ACTIVE' : 'purged') + '. The CLI acts on all six at once via apply / revert.');
+    fb.appendChild(textNode);
+    fb.appendChild(b);
+    fb.appendChild(textNode2);
     render();
   });
 
   document.getElementById('btn-apply').addEventListener('click', function () {
     KEYS.forEach(function (k) { state[k] = false; });
     var n = KEYS.length;
-    fb.innerHTML = 'result: <b>dsh purge applied: ' + n + ' rules set to purged</b> — none of the six rules are active.';
+    fb.textContent = '';
+    var textNode = document.createTextNode('result: ');
+    var b = document.createElement('b');
+    b.textContent = 'dsh purge applied: ' + n + ' rules set to purged';
+    var textNode2 = document.createTextNode(' — none of the six rules are active.');
+    fb.appendChild(textNode);
+    fb.appendChild(b);
+    fb.appendChild(textNode2);
     render();
   });
 
   document.getElementById('btn-revert').addEventListener('click', function () {
     RULES.forEach(function (r) { state[r.rule] = (r.default === 'on'); });
-    fb.innerHTML = 'result: <b>dsh purge reverted to defaults</b> — every rule from rules.csv is ACTIVE again.';
+    fb.textContent = '';
+    var textNode = document.createTextNode('result: ');
+    var b = document.createElement('b');
+    b.textContent = 'dsh purge reverted to defaults';
+    var textNode2 = document.createTextNode(' — every rule from rules.csv is ACTIVE again.');
+    fb.appendChild(textNode);
+    fb.appendChild(b);
+    fb.appendChild(textNode2);
     render();
   });
 
