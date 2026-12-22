@@ -11,8 +11,10 @@ DEFAULTS = {
 }
 def load():
     if STATE.exists():
-        try: return json.loads(STATE.read_text(encoding="utf-8"))
-        except Exception: pass
+        try:
+            return json.loads(STATE.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            pass
     return dict(DEFAULTS)
 def save(obj): STATE.write_text(json.dumps(obj, indent=2), encoding="utf-8")
 def apply_purge():
