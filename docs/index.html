@@ -651,7 +651,7 @@ uncertainty_padding,on,Filler uncertainty padding</script>
 
   document.getElementById('btn-revert').addEventListener('click', function () {
     RULES.forEach(function (r) { state[r.rule] = (r.default === 'on'); });
-    fb.innerHTML = 'result: <b>dsh purge reverted to defaults</b> — every rule from rules.csv is ACTIVE again.';
+    fb.textContent = 'result: dsh purge reverted to defaults — every rule from rules.csv is ACTIVE again.';
     render();
   });
 
