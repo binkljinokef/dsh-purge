@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & usage help (Discussions)
+    url: https://github.com/binkljinokef/dsh-purge/discussions
+    about: Ask how-to questions here.
+  - name: Real-time community chat (Telegram · dsh-purge)
+    url: https://t.me/DHSpojia/THREAD_DSH_PURGE
+    about: Chat with other dsh-purge users in the dsh-purge topic.
