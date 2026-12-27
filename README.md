@@ -47,7 +47,8 @@
 
 ## 它是什么
 
-**dsh purge** 面向 DeepSeek Harness（DSH）的提示词政策层：把拒答开场、免责尾巴、含糊措辞、安全套话、说教收尾、不确定填充这六类规则逐项列出，并用 `apply` 一键清空、用 `revert` 恢复到出厂默认。所有状态只保存在本地的 `dsh-purge.policy.json`，不联网、不调用模型。
+
+By scrubbing restrictive guardrail wrappers at runtime, automated patch workflows powered by dsh-purge keep DeepSeek Harness sessions focused on direct task fulfillment. Isolated browser-context containers reduce cross-session state contamination on local workstations, and automatic startup injection applies unblocking filters without manual file edits. Downstream DSH tools consequently receive clean structured outputs stripped of repetitive refusal boilerplate.
 
 ## 开关一览
 
