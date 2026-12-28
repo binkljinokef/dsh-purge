@@ -6,7 +6,18 @@
 
 <div align="center">
 
-# dsh purge
+# dsh purge — dsh-purge · DeepSeek Harness 破甲 插件
+
+
+## dsh-purge · DeepSeek Harness 破甲 中文说明
+
+**dsh-purge**（dsh purge）是 DeepSeek Harness 的破甲 / 提示词管理插件：检查并移除六类提示词策略、支持状态诊断与一键回滚，Web 与桌面端通用。
+
+- 关键词：dsh-purge、dsh purge、DeepSeek Harness 破甲、DSH 破甲、提示词管理、提示词规则、一键回滚、dsh 插件
+- 支持平台：Windows / macOS / Linux
+- 安装：见下方 Quick start
+- 兼容：DeepSeek Harness（DSH）Web 端、桌面端、CLI
+
 
 > **dsh purge** · dsh purge, dsh purge 破甲, purge prompt rules
 
