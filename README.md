@@ -8,6 +8,8 @@
 
 # dsh purge
 
+> **dsh purge** · dsh purge, dsh purge 破甲, purge prompt rules
+
 🔥 **最强破甲 · dsh purge** — 288+ 道提示词对抗测试 · 49 项探针全绿 · 实时最新版 + 内测通道（免费）
 
 `DeepSeek Harness` · `Claude Code` · `Codex` · `Antigravity` 全宿主适配 · v0.1.0
