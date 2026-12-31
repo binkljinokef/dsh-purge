@@ -11,7 +11,7 @@
 **73 条宿主补丁 · 逐层状态自检 · 左侧栏整页设置 · 一键回滚**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-dsh-purge-7c3aed?style=flat-square)](https://github.com/binkljinokef/dsh-purge)
+[![keyword](https://img.shields.io/badge/keyword-dsh--purge-7c3aed?style=flat-square)](https://github.com/binkljinokef/dsh-purge)
 
 </div>
 
